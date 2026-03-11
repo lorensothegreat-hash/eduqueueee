@@ -1,0 +1,9 @@
+```
+config.php
+test-db.php
+check-user.php
+fix-password.php
+session-test.php
+cron/reset.log
+assets/qr_codes/
+```
